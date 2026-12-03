@@ -344,7 +344,7 @@ const CAT_EN = ["Coffee", "Pizza", "Iced Coffee", "Desserts", "Cold Drinks", "Br
 const CAT_AR = ["القهوة", "بيتزا", "قهوة باردة", "الحلويات", "المشروبات الباردة", "الفطور", "فواكه وتسالي", "الشيشة", "ساندوتشات", "الكوكتيلات", "العصائر الطازجة", "المقبلات", "المشروبات الساخنة", "القهوة التركي", "المشروبات الغازية", "شوربة", "سلطة", "الباستا", "الأطباق الرئيسية", "أعياد ميلاد", "مناقيش"];
 let inCat=false;
 /* رابط تقييم جوجل ماب: ضع رابط write-a-review هنا لتظهر النجمة */
-const REVIEW_URL = 'https://search.google.com/local/writereview?placeid=ChIJc1cRybTRwxURWh4mrWryJ0Q';
+const REVIEW_URL = '';
 
 let lang='ar', table=23, curCat=0, cart={}, pending=null;
 /* إرسال الطلب لشاشة الطاقم عن طريق Apps Script */
@@ -359,7 +359,7 @@ function sendToStaff(payload){
 }
 
 /* إشعار فوري للتابلت عبر ntfy (يُرسل من متصفح العميل مباشرة) */
-const STAFF_URL = 'https://se7s4g-ux.github.io/ov-staff/';
+const STAFF_URL = 'https://se7s4g-ux.github.io/cafe-secure-test/';
 function pushNtfy(payload){
   if(!CAFE_TOPIC) return;
   try{
